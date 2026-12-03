@@ -1,0 +1,78 @@
+# Linux replication of research/2026-12-mathlib, section 3 (toolchain private parts, lean4#16704).
+# Pinned to the same Mathlib commit and toolchain as the macOS run.
+name: coreprobe-linux
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [research/linux-coreprobe]
+    paths: [research/2026-12-mathlib/**, .github/workflows/coreprobe-linux.yml]
+
+env:
+  MATHLIB_REV: 7569ed00f9c17a1f2e56b25db02de68e5ba5c1f2
+  RUNS: "5"
+
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Free disk space (Mathlib cache needs about 8 GB)
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+          df -h /
+
+      - name: Machine
+        run: |
+          uname -a
+          nproc
+          free -m
+          sudo apt-get install -y time >/dev/null
+          /usr/bin/time --version
+
+      - name: Install elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Mathlib at the pinned commit, with cache
+        run: |
+          mkdir mathlib && cd mathlib
+          git init -q
+          git remote add origin https://github.com/leanprover-community/mathlib4.git
+          git fetch -q --depth 1 origin "$MATHLIB_REV"
+          git checkout -q FETCH_HEAD
+          cat lean-toolchain
+          lake exe cache get
+          du -sh .lake
+
+      - name: Probe two roots
+        run: |
+          set -euo pipefail
+          R=$PWD/research/2026-12-mathlib
+          mkdir -p out
+          cd mathlib
+          for root in Mathlib.Algebra.Homology.DerivedCategory.TStructure Mathlib.Algebra.GradedFunLike; do
+            lake query --json "+${root}:setup" > "../out/setup-${root}.json"
+            echo "== $root" | tee -a ../out/coreprobe.txt
+            "$R/run_coreprobe.sh" "$PWD" "$PWD/../out/setup-${root}.json" "${root//.//}.lean" "$RUNS" | tee -a ../out/coreprobe.txt
+          done
+
+      - name: Negative test (a broken setup must fail the runner)
+        run: |
+          if research/2026-12-mathlib/run_coreprobe.sh "$PWD/mathlib" /nonexistent.json Mathlib/Algebra/GradedFunLike.lean 1; then
+            echo "runner accepted a broken setup"; exit 1
+          fi
+
+      - name: Summary
+        if: always()
+        run: |
+          { echo '```'; uname -srm; free -m | head -2; cat out/coreprobe.txt 2>/dev/null; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: coreprobe-linux
+          path: out/coreprobe.txt

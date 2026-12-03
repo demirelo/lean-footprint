@@ -1,0 +1,67 @@
+[
+ {
+  "root": "Mathlib.Algebra.Algebra.StrictPositivity",
+  "seconds": 7.8,
+  "importMs": 2532,
+  "leanModules": 3131,
+  "leanLakeModules": 1383,
+  "lakeMapModules": 1383,
+  "inLakeNotLoaded": [],
+  "noDataCount": 38,
+  "leanDataBytesLakePart": 329836640,
+  "lakeMapSelectedBytes": 333955808,
+  "coreDataBytes": 1066698992
+ },
+ {
+  "root": "Mathlib.Algebra.BigOperators.Expect",
+  "seconds": 2.2,
+  "importMs": 768,
+  "leanModules": 2767,
+  "leanLakeModules": 1026,
+  "lakeMapModules": 1026,
+  "inLakeNotLoaded": [],
+  "noDataCount": 35,
+  "leanDataBytesLakePart": 223590304,
+  "lakeMapSelectedBytes": 227283664,
+  "coreDataBytes": 1059266480
+ },
+ {
+  "root": "Mathlib.Algebra.GradedFunLike",
+  "seconds": 2.3,
+  "importMs": 587,
+  "leanModules": 1758,
+  "leanLakeModules": 355,
+  "lakeMapModules": 355,
+  "inLakeNotLoaded": [],
+  "noDataCount": 35,
+  "leanDataBytesLakePart": 72139680,
+  "lakeMapSelectedBytes": 76398800,
+  "coreDataBytes": 889295680
+ },
+ {
+  "root": "Mathlib.Algebra.GroupWithZero.Units.Lemmas",
+  "seconds": 2.0,
+  "importMs": 582,
+  "leanModules": 1782,
+  "leanLakeModules": 406,
+  "lakeMapModules": 406,
+  "inLakeNotLoaded": [],
+  "noDataCount": 35,
+  "leanDataBytesLakePart": 83445272,
+  "lakeMapSelectedBytes": 87259400,
+  "coreDataBytes": 877064352
+ },
+ {
+  "root": "Mathlib.Algebra.Homology.DerivedCategory.TStructure",
+  "seconds": 2.7,
+  "importMs": 1282,
+  "leanModules": 3493,
+  "leanLakeModules": 1737,
+  "lakeMapModules": 1737,
+  "inLakeNotLoaded": [],
+  "noDataCount": 39,
+  "leanDataBytesLakePart": 486022296,
+  "lakeMapSelectedBytes": 490175328,
+  "coreDataBytes": 1079886656
+ }
+]

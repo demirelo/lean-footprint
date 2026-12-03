@@ -1,0 +1,482 @@
+[
+ {
+  "root": "Mathlib.Algebra.Algebra.StrictPositivity",
+  "modules": 1383,
+  "mathlibModules": 1092,
+  "selectedBytes": 333955808,
+  "mathlibBytes": 281735928,
+  "naiveBytes": 496047784
+ },
+ {
+  "root": "Mathlib.Algebra.BigOperators.Expect",
+  "modules": 1026,
+  "mathlibModules": 737,
+  "selectedBytes": 227283664,
+  "mathlibBytes": 175126808,
+  "naiveBytes": 365406280
+ },
+ {
+  "root": "Mathlib.Algebra.GradedFunLike",
+  "modules": 355,
+  "mathlibModules": 155,
+  "selectedBytes": 76398800,
+  "mathlibBytes": 43517080,
+  "naiveBytes": 147573856
+ },
+ {
+  "root": "Mathlib.Algebra.GroupWithZero.Units.Lemmas",
+  "modules": 406,
+  "mathlibModules": 162,
+  "selectedBytes": 87259400,
+  "mathlibBytes": 47893176,
+  "naiveBytes": 167018984
+ },
+ {
+  "root": "Mathlib.Algebra.Homology.DerivedCategory.TStructure",
+  "modules": 1737,
+  "mathlibModules": 1446,
+  "selectedBytes": 490175328,
+  "mathlibBytes": 437955448,
+  "naiveBytes": 673158520
+ },
+ {
+  "root": "Mathlib.Algebra.Homology.HomotopyCategory.SingleFunctors",
+  "modules": 1462,
+  "mathlibModules": 1173,
+  "selectedBytes": 392328112,
+  "mathlibBytes": 340171256,
+  "naiveBytes": 556703968
+ },
+ {
+  "root": "Mathlib.Algebra.Homology.SpectralObject.SpectralSequence",
+  "modules": 1220,
+  "mathlibModules": 931,
+  "selectedBytes": 339919040,
+  "mathlibBytes": 287762184,
+  "naiveBytes": 494983088
+ },
+ {
+  "root": "Mathlib.Algebra.Order.Ring.Idempotent",
+  "modules": 443,
+  "mathlibModules": 199,
+  "selectedBytes": 99695680,
+  "mathlibBytes": 60329456,
+  "naiveBytes": 183398040
+ },
+ {
+  "root": "Mathlib.Algebra.Polynomial.Reverse",
+  "modules": 1255,
+  "mathlibModules": 964,
+  "selectedBytes": 288869072,
+  "mathlibBytes": 236649192,
+  "naiveBytes": 443325736
+ },
+ {
+  "root": "Mathlib.Algebra.Ring.Subsemiring.Basic",
+  "modules": 872,
+  "mathlibModules": 584,
+  "selectedBytes": 198700192,
+  "mathlibBytes": 146577856,
+  "naiveBytes": 327560928
+ },
+ {
+  "root": "Mathlib.Algebra.TrivSqZeroExt.Basic",
+  "modules": 1204,
+  "mathlibModules": 915,
+  "selectedBytes": 291690440,
+  "mathlibBytes": 239533584,
+  "naiveBytes": 437096864
+ },
+ {
+  "root": "Mathlib.AlgebraicGeometry.PointsPi",
+  "modules": 2568,
+  "mathlibModules": 2277,
+  "selectedBytes": 709664688,
+  "mathlibBytes": 657444808,
+  "naiveBytes": 936791720
+ },
+ {
+  "root": "Mathlib.AlgebraicGeometry.Sites.BigZariski",
+  "modules": 2528,
+  "mathlibModules": 2237,
+  "selectedBytes": 699931904,
+  "mathlibBytes": 647712024,
+  "naiveBytes": 925646176
+ },
+ {
+  "root": "Mathlib.Analysis.CStarAlgebra.Matrix",
+  "modules": 2459,
+  "mathlibModules": 2168,
+  "selectedBytes": 610504120,
+  "mathlibBytes": 558284240,
+  "naiveBytes": 824435136
+ },
+ {
+  "root": "Mathlib.Analysis.Calculus.AddTorsor.Coord",
+  "modules": 2432,
+  "mathlibModules": 2141,
+  "selectedBytes": 610640032,
+  "mathlibBytes": 558420152,
+  "naiveBytes": 821089656
+ },
+ {
+  "root": "Mathlib.Analysis.Complex.OpenMapping",
+  "modules": 2951,
+  "mathlibModules": 2660,
+  "selectedBytes": 722784528,
+  "mathlibBytes": 670564648,
+  "naiveBytes": 952545000
+ },
+ {
+  "root": "Mathlib.Analysis.Convex.NNReal",
+  "modules": 1336,
+  "mathlibModules": 1045,
+  "selectedBytes": 322898520,
+  "mathlibBytes": 270678640,
+  "naiveBytes": 487263168
+ },
+ {
+  "root": "Mathlib.Analysis.InnerProductSpace.LinearPMap",
+  "modules": 2458,
+  "mathlibModules": 2167,
+  "selectedBytes": 610471496,
+  "mathlibBytes": 558251616,
+  "naiveBytes": 824443824
+ },
+ {
+  "root": "Mathlib.Analysis.InnerProductSpace.ProdL2",
+  "modules": 2442,
+  "mathlibModules": 2151,
+  "selectedBytes": 605724792,
+  "mathlibBytes": 553504912,
+  "naiveBytes": 819235448
+ },
+ {
+  "root": "Mathlib.Analysis.SpecialFunctions.Gaussian.GaussianIntegral",
+  "modules": 2794,
+  "mathlibModules": 2503,
+  "selectedBytes": 688308896,
+  "mathlibBytes": 636089016,
+  "naiveBytes": 914264656
+ },
+ {
+  "root": "Mathlib.CategoryTheory.Abelian.Projective.Extend",
+  "modules": 1508,
+  "mathlibModules": 1219,
+  "selectedBytes": 404371560,
+  "mathlibBytes": 352214704,
+  "naiveBytes": 570336888
+ },
+ {
+  "root": "Mathlib.CategoryTheory.Bicategory.Strict.Basic",
+  "modules": 570,
+  "mathlibModules": 287,
+  "selectedBytes": 132694248,
+  "mathlibBytes": 82237072,
+  "naiveBytes": 247049744
+ },
+ {
+  "root": "Mathlib.CategoryTheory.Functor.CurryingFour",
+  "modules": 577,
+  "mathlibModules": 294,
+  "selectedBytes": 136346600,
+  "mathlibBytes": 85889424,
+  "naiveBytes": 251050208
+ },
+ {
+  "root": "Mathlib.CategoryTheory.Functor.CurryingThree",
+  "modules": 575,
+  "mathlibModules": 292,
+  "selectedBytes": 135067096,
+  "mathlibBytes": 84609920,
+  "naiveBytes": 249693064
+ },
+ {
+  "root": "Mathlib.CategoryTheory.Limits.Final.Connected",
+  "modules": 864,
+  "mathlibModules": 576,
+  "selectedBytes": 228059432,
+  "mathlibBytes": 175937096,
+  "naiveBytes": 359926272
+ },
+ {
+  "root": "Mathlib.CategoryTheory.Sites.Over",
+  "modules": 1281,
+  "mathlibModules": 993,
+  "selectedBytes": 323923712,
+  "mathlibBytes": 271801376,
+  "naiveBytes": 472415512
+ },
+ {
+  "root": "Mathlib.Data.Finset.Lattice.Lemmas",
+  "modules": 613,
+  "mathlibModules": 327,
+  "selectedBytes": 139291536,
+  "mathlibBytes": 87462544,
+  "naiveBytes": 255804328
+ },
+ {
+  "root": "Mathlib.Data.List.Nodup",
+  "modules": 499,
+  "mathlibModules": 221,
+  "selectedBytes": 114313232,
+  "mathlibBytes": 63204088,
+  "naiveBytes": 222814440
+ },
+ {
+  "root": "Mathlib.Data.Nat.Dist",
+  "modules": 663,
+  "mathlibModules": 379,
+  "selectedBytes": 150906984,
+  "mathlibBytes": 99463936,
+  "naiveBytes": 270111720
+ },
+ {
+  "root": "Mathlib.Data.Nat.ModEq",
+  "modules": 649,
+  "mathlibModules": 365,
+  "selectedBytes": 151136544,
+  "mathlibBytes": 99693496,
+  "naiveBytes": 269937136
+ },
+ {
+  "root": "Mathlib.Data.Rat.Cardinal",
+  "modules": 930,
+  "mathlibModules": 641,
+  "selectedBytes": 204074560,
+  "mathlibBytes": 151917704,
+  "naiveBytes": 335581600
+ },
+ {
+  "root": "Mathlib.Data.Sum.Basic",
+  "modules": 154,
+  "mathlibModules": 75,
+  "selectedBytes": 40855440,
+  "mathlibBytes": 22992216,
+  "naiveBytes": 79517208
+ },
+ {
+  "root": "Mathlib.Geometry.Convex.ConvexSpace.Barycenter",
+  "modules": 1090,
+  "mathlibModules": 799,
+  "selectedBytes": 249646696,
+  "mathlibBytes": 197426816,
+  "naiveBytes": 390122384
+ },
+ {
+  "root": "Mathlib.Geometry.Euclidean.NinePointCircle",
+  "modules": 2504,
+  "mathlibModules": 2213,
+  "selectedBytes": 618086200,
+  "mathlibBytes": 565866320,
+  "naiveBytes": 833690608
+ },
+ {
+  "root": "Mathlib.Geometry.Manifold.Complex",
+  "modules": 2814,
+  "mathlibModules": 2523,
+  "selectedBytes": 697829080,
+  "mathlibBytes": 645609200,
+  "naiveBytes": 925993800
+ },
+ {
+  "root": "Mathlib.Geometry.Manifold.HasGroupoid",
+  "modules": 1448,
+  "mathlibModules": 1157,
+  "selectedBytes": 323091928,
+  "mathlibBytes": 270872048,
+  "naiveBytes": 490589776
+ },
+ {
+  "root": "Mathlib.GroupTheory.GroupAction.MultipleTransitivity",
+  "modules": 1351,
+  "mathlibModules": 1060,
+  "selectedBytes": 296791824,
+  "mathlibBytes": 244571944,
+  "naiveBytes": 451813848
+ },
+ {
+  "root": "Mathlib.GroupTheory.NoncommPiCoprod",
+  "modules": 1151,
+  "mathlibModules": 863,
+  "selectedBytes": 255651424,
+  "mathlibBytes": 203529088,
+  "naiveBytes": 395850440
+ },
+ {
+  "root": "Mathlib.GroupTheory.Perm.Cycle.PossibleTypes",
+  "modules": 1283,
+  "mathlibModules": 992,
+  "selectedBytes": 282789424,
+  "mathlibBytes": 230569544,
+  "naiveBytes": 435056936
+ },
+ {
+  "root": "Mathlib.LinearAlgebra.Matrix.BaseChange",
+  "modules": 1753,
+  "mathlibModules": 1462,
+  "selectedBytes": 427614584,
+  "mathlibBytes": 375394704,
+  "naiveBytes": 607950800
+ },
+ {
+  "root": "Mathlib.LinearAlgebra.Matrix.Permutation",
+  "modules": 2462,
+  "mathlibModules": 2171,
+  "selectedBytes": 611385248,
+  "mathlibBytes": 559165368,
+  "naiveBytes": 825425720
+ },
+ {
+  "root": "Mathlib.ModelTheory.Basic",
+  "modules": 855,
+  "mathlibModules": 567,
+  "selectedBytes": 191825608,
+  "mathlibBytes": 139703272,
+  "naiveBytes": 320368280
+ },
+ {
+  "root": "Mathlib.Order.Interval.Set.Union",
+  "modules": 650,
+  "mathlibModules": 364,
+  "selectedBytes": 148470608,
+  "mathlibBytes": 96641616,
+  "naiveBytes": 267427608
+ },
+ {
+  "root": "Mathlib.Order.JordanHolder",
+  "modules": 791,
+  "mathlibModules": 503,
+  "selectedBytes": 177458888,
+  "mathlibBytes": 125336552,
+  "naiveBytes": 302392536
+ },
+ {
+  "root": "Mathlib.Order.KonigLemma",
+  "modules": 871,
+  "mathlibModules": 583,
+  "selectedBytes": 195448848,
+  "mathlibBytes": 143326512,
+  "naiveBytes": 324779896
+ },
+ {
+  "root": "Mathlib.RingTheory.Congruence.BigOperators",
+  "modules": 907,
+  "mathlibModules": 619,
+  "selectedBytes": 203690728,
+  "mathlibBytes": 151568392,
+  "naiveBytes": 334027800
+ },
+ {
+  "root": "Mathlib.RingTheory.DedekindDomain.FiniteAdeleRing",
+  "modules": 2621,
+  "mathlibModules": 2330,
+  "selectedBytes": 684102128,
+  "mathlibBytes": 631882248,
+  "naiveBytes": 900978856
+ },
+ {
+  "root": "Mathlib.RingTheory.Flat.Domain",
+  "modules": 1716,
+  "mathlibModules": 1425,
+  "selectedBytes": 433181960,
+  "mathlibBytes": 380962080,
+  "naiveBytes": 611756320
+ },
+ {
+  "root": "Mathlib.RingTheory.HahnSeries.Cardinal",
+  "modules": 1317,
+  "mathlibModules": 1028,
+  "selectedBytes": 312862544,
+  "mathlibBytes": 260705688,
+  "naiveBytes": 464554656
+ },
+ {
+  "root": "Mathlib.RingTheory.IntegralClosure.Algebra.Defs",
+  "modules": 1209,
+  "mathlibModules": 919,
+  "selectedBytes": 285080568,
+  "mathlibBytes": 232894552,
+  "naiveBytes": 428605384
+ },
+ {
+  "root": "Mathlib.RingTheory.Norm.Transitivity",
+  "modules": 2016,
+  "mathlibModules": 1725,
+  "selectedBytes": 487292216,
+  "mathlibBytes": 435072336,
+  "naiveBytes": 676413440
+ },
+ {
+  "root": "Mathlib.RingTheory.Perfectoid.BDeRham",
+  "modules": 2428,
+  "mathlibModules": 2137,
+  "selectedBytes": 585587152,
+  "mathlibBytes": 533367272,
+  "naiveBytes": 797424008
+ },
+ {
+  "root": "Mathlib.RingTheory.Perfectoid.FontaineTheta",
+  "modules": 2428,
+  "mathlibModules": 2137,
+  "selectedBytes": 586286776,
+  "mathlibBytes": 534066896,
+  "naiveBytes": 798048608
+ },
+ {
+  "root": "Mathlib.RingTheory.Smooth.StandardSmoothOfFree",
+  "modules": 2418,
+  "mathlibModules": 2127,
+  "selectedBytes": 633917800,
+  "mathlibBytes": 581697920,
+  "naiveBytes": 843568856
+ },
+ {
+  "root": "Mathlib.Tactic.ApplyAt",
+  "modules": 104,
+  "mathlibModules": 43,
+  "selectedBytes": 22940392,
+  "mathlibBytes": 10595344,
+  "naiveBytes": 46623792
+ },
+ {
+  "root": "Mathlib.Tactic.Basic",
+  "modules": 105,
+  "mathlibModules": 44,
+  "selectedBytes": 23306288,
+  "mathlibBytes": 10961240,
+  "naiveBytes": 47274792
+ },
+ {
+  "root": "Mathlib.Topology.Algebra.Algebra",
+  "modules": 1404,
+  "mathlibModules": 1115,
+  "selectedBytes": 334110728,
+  "mathlibBytes": 281953872,
+  "naiveBytes": 488597560
+ },
+ {
+  "root": "Mathlib.Topology.Algebra.Module.FiniteDimension",
+  "modules": 2280,
+  "mathlibModules": 1989,
+  "selectedBytes": 544253240,
+  "mathlibBytes": 492033360,
+  "naiveBytes": 748379920
+ },
+ {
+  "root": "Mathlib.Topology.MetricSpace.ProperSpace",
+  "modules": 1266,
+  "mathlibModules": 975,
+  "selectedBytes": 277072800,
+  "mathlibBytes": 224852920,
+  "naiveBytes": 435428936
+ },
+ {
+  "root": "Mathlib.Topology.Sheaves.AddCommGrpCat",
+  "modules": 1805,
+  "mathlibModules": 1514,
+  "selectedBytes": 487953360,
+  "mathlibBytes": 435733480,
+  "naiveBytes": 666696448
+ }
+]

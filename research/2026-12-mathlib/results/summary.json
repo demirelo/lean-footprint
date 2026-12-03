@@ -1,0 +1,18 @@
+{
+  "mathlibRev": "7569ed00f9c17a1f2e56b25db02de68e5ba5c1f2",
+  "seed": 20261203,
+  "roots": 60,
+  "edges": 170,
+  "lakeQuerySeconds": 4.7,
+  "setupsQueried": 228,
+  "edgeSpearman_n_vs_bytes": 0.9326,
+  "bytesPerModule_p10_p50_p90": [
+    55075,
+    220744,
+    422374
+  ],
+  "p90_over_p10": 7.67,
+  "rootSpearman_mathlibModules_vs_bytes": 0.9901,
+  "naiveOverSelected_median": 1.506,
+  "verdict_bytesAddInformation": true
+}
