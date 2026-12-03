@@ -69,3 +69,7 @@ which you can run from the Actions tab.
 
 A useful shortcut found on the way: `lake query --json +Mod:setup` prints the build-mode
 artifact map for a module without rebuilding anything.
+
+## License
+
+Apache-2.0, the same license as Lean and Mathlib. See [LICENSE](LICENSE).
