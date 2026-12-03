@@ -60,3 +60,21 @@ not report resident memory. The RSS numbers above are new evidence for it.
 
 Limits: one root, one machine, macOS only. `loadExts := true` with initializers enabled, but no
 elaboration of the module body, so this is the import phase only.
+
+## 4. Linux replication (2026-12-03)
+
+GitHub Actions `ubuntu-24.04` (7932 MB RAM), same Mathlib commit and toolchain,
+`.github/workflows/coreprobe-linux.yml`, run
+[47192284724](https://github.com/demirelo/lean-footprint/actions/runs/47192284724). 5 runs per mode.
+The negative test passed (a broken setup made the runner exit non-zero).
+
+| Root | Modules | Constants | Peak RSS, Lake | Peak RSS, toolchain `.olean` only | Import ms, runs 2-5 |
+|---|---|---|---|---|---|
+| `...DerivedCategory.TStructure` | 3493 | 260362 | 3233-3268 MB | 2478-2479 MB | 1831-1853 vs 881-908 |
+| `Mathlib.Algebra.GradedFunLike` | 1758 | 116373 | 2611 MB | 1971-1973 MB | 1336-1376 vs 565-589 |
+
+Peak RSS falls by **790 MB (24 %)** and **640 MB (25 %)**, with identical module and constant
+counts. On this runner the import phase is also about **2x faster** (about 950 ms and 770 ms saved).
+lean4#16704 reports 45 to 65 ms saved per full compile on its machine. The cause of the difference
+is not known; candidates are the runner's slower storage and its 2 CPUs. Do not quote the time
+result without a second machine.
