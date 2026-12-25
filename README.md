@@ -45,6 +45,9 @@ Needs `elan`, `python3` and about 8 GB of disk for the Mathlib cache.
 git clone https://github.com/leanprover-community/mathlib4.git mathlib
 cd mathlib && git checkout 7569ed00f9c17a1f2e56b25db02de68e5ba5c1f2 && lake exe cache get && cd ..
 
+# Finding 2, from the committed results only (no Lean, no Mathlib; runs in CI)
+python3 -I research/2026-12-mathlib/check_results.py
+
 # Finding 2: bytes vs module count (about 20 s)
 python3 research/2026-12-mathlib/measure.py mathlib out
 
@@ -65,6 +68,7 @@ which you can run from the Actions tab.
 | `research/2026-12-mathlib/CoreProbe.lean` | Imports a module as Lake does, or with toolchain modules mapped to `.olean` |
 | `research/2026-12-mathlib/run_coreprobe.sh` | Runs both modes, records peak RSS, fails on any crashed import |
 | `research/2026-12-mathlib/measure.py` | The bytes vs module count study |
+| `research/2026-12-mathlib/check_results.py` | Recomputes the Finding 2 numbers from `results/` and fails on any difference |
 | `research/2026-12-mathlib/results/` | Raw output of `measure.py` |
 
 A useful shortcut found on the way: `lake query --json +Mod:setup` prints the build-mode
